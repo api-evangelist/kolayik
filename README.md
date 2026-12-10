@@ -107,7 +107,19 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Kolayik Agentic Access](https://apis.io/agentic-access/kolayik/kolayik-agentic-access/)
+- [KolayIK Agentic Access](https://apis.io/agentic-access/kolayik/kolayik-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [Envelope](https://apis.io/schemas/kolayik/kolayik-envelope/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Kolayik Context](https://apis.io/jsonld/kolayik/kolayik-context/)
 
 #### Collections (11)
 
@@ -129,15 +141,33 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Kolayik Public Api Overlay](https://apis.io/overlays/kolayik/kolayik-public-api-overlay/)
+- [KolayIK Public Api Overlay](https://apis.io/overlays/kolayik/kolayik-public-api-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [KolayIK API Rules](https://apis.io/rules/kolayik/kolayik-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Kolayik Authentication](https://apis.io/security/kolayik/kolayik-authentication/)
-- [Kolayik Domain Security](https://apis.io/security/kolayik/kolayik-domain-security/)
-- [Kolayik Vulnerability Disclosure](https://apis.io/security/kolayik/kolayik-vulnerability-disclosure/)
+- [KolayIK Authentication](https://apis.io/security/kolayik/kolayik-authentication/)
+- [KolayIK Domain Security](https://apis.io/security/kolayik/kolayik-domain-security/)
+- [KolayIK Vulnerability Disclosure](https://apis.io/security/kolayik/kolayik-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [KolayIK Plans Pricing](https://apis.io/plans/kolayik/kolayik-plans-pricing/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [KolayIK Finops](https://apis.io/finops/kolayik/kolayik-finops/)
 
 ## Where to find this API
 
@@ -147,7 +177,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://apidocs.kolayik.com/)
 - [API reference](https://apidocs.kolayik.com/)
 - [Pricing](https://kolayik.com/insan-kaynaklari-yazilimi-fiyatlari)
-- [Sign up](https://kolayik.com/kayit-ol)
 - [Support](https://destek.kolayik.com/tr/)
 - [Changelog](https://updates.kolayik.com/tr)
 - [Blog](https://kolayik.com/blog)
@@ -160,18 +189,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 48.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 52.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 49.0 |
-| Contract governance | 18.2 |
-| Operational transparency | 36.8 |
+| Contract quality | 55.3 |
+| Contract governance | 31.8 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 51.8 |
-| Access clarity | 52.6 |
+| Access clarity | 57.4 |
 
-**Agent readiness 28.3** — agent-aware
+**Agent readiness 27.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -196,6 +225,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 29.4** — Employment & Payroll
 
